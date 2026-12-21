@@ -4,15 +4,15 @@
     "name": "Doctor Doom Skills",
     "description": "Doctor Doom Custom Abilities",
     "uuid": "11112222-3333-4444-5555-666677778888",
-    "version":,
-    "min_engine_version": [1, 21, 0]
+    "version": [ 1, 0, 0 ],
+    "min_engine_version": [ 1, 21, 0 ]
   },
   "modules": [
     {
       "type": "script",
       "language": "javascript",
       "uuid": "99998888-7777-6666-5555-444433332222",
-      "version":,
+      "version": [ 1, 0, 0 ],
       "entry": "scripts/main.js"
     }
   ],
