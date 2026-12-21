@@ -1,0 +1,17 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "minecraft:npc",
+      "materials": { "default": "npc" },
+      "textures": {
+        "default": "textures/entity/npc/npc_1"
+      },
+      "geometry": {
+        "default": "geometry.humanoid.custom"
+      },
+      "render_controllers": [ "controller.render.npc" ],
+      "spawn_egg": { "texture": "spawn_egg", "texture_index": 35 }
+    }
+  }
+}
