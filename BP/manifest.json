@@ -1,8 +1,8 @@
 {
   "format_version": 2,
   "header": {
-    "name": "Doctor Doom Skills (BP)",
-    "description": "Doctor Doom Custom Abilities Script",
+    "name": "Doctor Doom Skills",
+    "description": "Doctor Doom Custom Abilities",
     "uuid": "11112222-3333-4444-5555-666677778888",
     "version":,
     "min_engine_version": [1, 21, 0]
